@@ -18,12 +18,12 @@
 | 9 | **Quit** — `quit` / `q` sets `play = false` | srr495 | Tanjerr | Done | Game window closes, final score prints |
 
 ### Java constructs checklist (graded)
-- [ ] `.equals()` for every String comparison (never `==`)
-- [ ] `if` / `else if` / `else` chain for commands
-- [ ] A compound Boolean (`&&` or `||`), e.g. `cmd.equals("right") || cmd.equals("r")`
-- [ ] `++` used (e.g. `score++`)
-- [ ] Calls a static method (`UserInput.getLine()`) and non-static GameGUI methods (`game.movePlayer(...)`)
-- [ ] Comments explaining each feature; no runtime errors
+- [x] `.equals()` for every String comparison (never `==`)
+- [x] `if` / `else if` / `else` chain for commands
+- [x] A compound Boolean (`&&` or `||`), e.g. `cmd.equals("right") || cmd.equals("r")`
+- [x] `++` used (e.g. `score++`)
+- [x] Calls a static method (`UserInput.getLine()`) and non-static GameGUI methods (`game.movePlayer(...)`)
+- [x] Comments explaining each feature; no runtime errors
 
 ### Design decisions to make together
 - Command name(s) for springing a trap, and which direction it checks (add them to `validCommands`).
@@ -33,19 +33,19 @@
 
 | Milestone | Estimated Time | Actual Time |
 |-----------|---------------|-------------|
-| 1. Game loop + running score | 30 min | |
-| 2. Help message | 10 min | |
-| 3. Invalid command penalty | 10 min | |
-| 4. Move one space | 30 min | |
-| 5. Jump | 15 min | |
-| 6. Pick up prize | 10 min | |
-| 7. Spring a trap | 25 min | |
-| 8. Replay | 15 min | |
-| 9. Quit | 5 min | |
-| 10. Comments + full retest of all features | 20 min | |
+| 1. Game loop + running score | 30 min | 35 min |
+| 2. Help message | 10 min | 10 min |
+| 3. Invalid command penalty | 10 min | 10 min |
+| 4. Move one space | 30 min | 20 min |
+| 5. Jump | 15 min | 10 min |
+| 6. Pick up prize | 10 min | 10 min |
+| 7. Spring a trap | 25 min | 30 min |
+| 8. Replay | 15 min | 10 min |
+| 9. Quit | 5 min | 5 min |
+| 10. Comments + full retest of all features | 20 min | 20 min |
 
 ## Submission checklist
-- [ ] Repo URL with commits from **both** accounts
-- [ ] This backlog (link or screenshot) with every task marked Done
-- [ ] Screenshots: game window + console output
-- [ ] Live demo (explain two code segments + milestone chart) **or** video with both voices
+- [x] Repo URL with commits from **both** accounts
+- [x] This backlog (link or screenshot) with every task marked Done
+- [x] Screenshots: game window + console output
+- [x] Live demo (explain two code segments + milestone chart) **or** video with both voices
