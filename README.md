@@ -7,15 +7,15 @@
 
 | # | Task | Owner (Driver) | Navigator | Status | How to test |
 |---|------|----------------|-----------|--------|-------------|
-| 1 | **Running score + game loop** — read a command each turn with `UserInput.getLine()` (static), keep `score` updated | Tanjerr | srr495 | To Do | Type commands; loop keeps asking |
-| 2 | **Help** — `help` / `?` prints every valid command, score unchanged | srr495 | Tanjerr | To Do | Score same before and after `help` |
-| 3 | **Invalid command penalty** — unknown command deducts points (final `else`) | srr495 | Tanjerr | To Do | Type `xyz`, score goes down |
-| 4 | **Move one space** — `right/left/up/down` (`r/l/u/d`) → `score += game.movePlayer(±m, 0 or ±m)`, `score++` on a successful move | Tanjerr | srr495 | To Do | Player moves; hitting a wall shows penalty |
-| 5 | **Jump** — `jr/jl/ju/jd` → `game.movePlayer(±2*m, …)` | srr495 | Tanjerr | To Do | Player moves 2 squares; can't jump walls |
-| 6 | **Pick up prize** — `pickup` / `p` → `score += game.pickupPrize()` | Tanjerr | srr495 | To Do | On a coin: score up; elsewhere: penalty |
-| 7 | **Spring a trap** — add a command (e.g. `spring`), check `game.isTrap(dx, dy)` then `score += game.springTrap(dx, dy)` | srr495 | Tanjerr | To Do | Next to a trap: score up; none: penalty |
-| 8 | **Replay** — print score + `game.getSteps()` *before* `score += game.replay()` | Tanjerr | srr495 | To Do | Board resets, steps shown first |
-| 9 | **Quit** — `quit` / `q` sets `play = false` | srr495 | Tanjerr | To Do | Game window closes, final score prints |
+| 1 | **Running score + game loop** — read a command each turn with `UserInput.getLine()` (static), keep `score` updated | Tanjerr | srr495 | Done | Type commands; loop keeps asking |
+| 2 | **Help** — `help` / `?` prints every valid command, score unchanged | srr495 | Tanjerr | Done | Score same before and after `help` |
+| 3 | **Invalid command penalty** — unknown command deducts points (final `else`) | srr495 | Tanjerr | Done | Type `xyz`, score goes down |
+| 4 | **Move one space** — `right/left/up/down` (`r/l/u/d`) → `score += game.movePlayer(±m, 0 or ±m)`, `score++` on a successful move | Tanjerr | srr495 | Done | Player moves; hitting a wall shows penalty |
+| 5 | **Jump** — `jr/jl/ju/jd` → `game.movePlayer(±2*m, …)` | srr495 | Tanjerr | Done | Player moves 2 squares; can't jump walls |
+| 6 | **Pick up prize** — `pickup` / `p` → `score += game.pickupPrize()` | Tanjerr | srr495 | Done | On a coin: score up; elsewhere: penalty |
+| 7 | **Spring a trap** — add a command (e.g. `spring`), check `game.isTrap(dx, dy)` then `score += game.springTrap(dx, dy)` | srr495 | Tanjerr | Done | Next to a trap: score up; none: penalty |
+| 8 | **Replay** — print score + `game.getSteps()` *before* `score += game.replay()` | Tanjerr | srr495 | Done | Board resets, steps shown first |
+| 9 | **Quit** — `quit` / `q` sets `play = false` | srr495 | Tanjerr | Done | Game window closes, final score prints |
 
 ### Java constructs checklist (graded)
 - [ ] `.equals()` for every String comparison (never `==`)
