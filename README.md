@@ -1,7 +1,6 @@
 # Escape Room — Project Backlog & Milestone Chart
 
 **Status key:** To Do → In Progress → Done
-**Rule:** whoever is Driver for a task commits & pushes it from their own GitHub account. Swap Driver/Navigator after each task.
 
 ## Backlog (the 9 requirements)
 
