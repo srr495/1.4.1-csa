@@ -36,7 +36,7 @@ public class EscapeRoom
     game.createBoard();
 
     // size of move: one grid space is 60 pixels
-    int m = 60
+    int m = 60;
 
     // running score for the whole game
     int score = 0;
