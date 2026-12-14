@@ -49,7 +49,7 @@ public class EscapeRoom
       // static method call: read one line typed by the player
       String cmd = UserInput.getLine().trim().toLowerCase();
 
-      // ---------- move one space ----------
+      // move one space
       // movePlayer returns 0 if the move worked, or a negative penalty
       // for hitting a wall or going off the grid
       if (cmd.equals("right") || cmd.equals("r"))
@@ -89,7 +89,7 @@ public class EscapeRoom
         }
       }
 
-      // ---------- jump over one space (moves 2 spaces; walls still block) ----------
+      // jump over one space (moves 2 spaces; walls still block)
       else if (cmd.equals("jumpright") || cmd.equals("jump") || cmd.equals("jr"))
       {
         int result = game.movePlayer(2 * m, 0);
@@ -127,14 +127,14 @@ public class EscapeRoom
         }
       }
 
-      // ---------- pick up a prize ----------
+      // pick up a prize
       // pickupPrize returns +10 for a prize, or -10 if there is no prize here
       else if (cmd.equals("pickup") || cmd.equals("p"))
       {
         score += game.pickupPrize();
       }
 
-      // ---------- spring a trap ----------
+      // spring a trap
       // check the player's own space and the 4 spaces around it with isTrap,
       // and spring the first trap found for +5
       else if (cmd.equals("spring") || cmd.equals("s"))
@@ -166,7 +166,7 @@ public class EscapeRoom
         }
       }
 
-      // ---------- replay ----------
+      // replay
       // replay() resets the step count, so save the steps first.
       // replay() also gives +10 if the player reached the far right wall, -10 if not.
       else if (cmd.equals("replay"))
@@ -179,7 +179,7 @@ public class EscapeRoom
         score = 0;
       }
 
-      // ---------- help (does not change the score) ----------
+      // (does not change the score)
       else if (cmd.equals("help") || cmd.equals("?"))
       {
         System.out.println("Commands:");
@@ -192,13 +192,13 @@ public class EscapeRoom
         System.out.println("  quit/q      end the game");
       }
 
-      // ---------- quit ----------
+      // quit
       else if (cmd.equals("quit") || cmd.equals("q"))
       {
         play = false;
       }
 
-      // ---------- invalid command ----------
+      // invalid command
       else
       {
         System.out.println("\"" + cmd + "\" is not a valid command (-1 point). Type \"help\" for the list.");
